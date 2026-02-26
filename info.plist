@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bundleid</key>
+	<string>com.terminal-ai.alfredworkflow</string>
+	<key>category</key>
+	<string>Productivity</string>
+	<key>connections</key>
+	<dict>
+		<key>03A49C55-B891-4946-A031-6B5F74E1E592</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>D7F2A8E1-3B4C-4D5E-9F6A-1C2D3E4F5A6B</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>D7F2A8E1-3B4C-4D5E-9F6A-1C2D3E4F5A6B</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>E8A3B9F2-4C5D-4E6F-A071-2D3E4F5A6B7C</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+	</dict>
+	<key>createdby</key>
+	<string>Terminal AI</string>
+	<key>description</key>
+	<string>通过自然语言描述生成终端命令，调用本地 Ollama 模型</string>
+	<key>disabled</key>
+	<false/>
+	<key>name</key>
+	<string>Terminal AI</string>
+	<key>objects</key>
+	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>0</integer>
+				<key>argumenttreatemptyqueryaliasaliasaliasaliasas</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string>cmd</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyaliasaliasaliasaliasaliasaliasaliasaliasaliasaliasaliasalias</key>
+				<false/>
+				<key>queuedelaymode</key>
+				<integer>2</integer>
+				<key>queuemode</key>
+				<integer>1</integer>
+				<key>runningsubtext</key>
+				<string>正在生成命令...</string>
+				<key>script</key>
+				<string>python3 terminal_ai.py "{query}"</string>
+				<key>scriptargtype</key>
+				<integer>0</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string>输入自然语言描述来生成终端命令</string>
+				<key>title</key>
+				<string>Terminal AI</string>
+				<key>type</key>
+				<integer>0</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>03A49C55-B891-4946-A031-6B5F74E1E592</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>clipboardtext</key>
+				<string>{query}</string>
+				<key>transient</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.output.clipboard</string>
+			<key>uid</key>
+			<string>D7F2A8E1-3B4C-4D5E-9F6A-1C2D3E4F5A6B</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>lastpathcomponent</key>
+				<false/>
+				<key>onlyshowifquerypopulated</key>
+				<true/>
+				<key>removeextension</key>
+				<false/>
+				<key>text</key>
+				<string>已复制: {query}</string>
+				<key>title</key>
+				<string>Terminal AI</string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.output.notification</string>
+			<key>uid</key>
+			<string>E8A3B9F2-4C5D-4E6F-A071-2D3E4F5A6B7C</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>readme</key>
+	<string>Terminal AI - 通过自然语言描述生成终端命令
+
+使用方法：
+1. 在 Alfred 中输入 cmd + 自然语言描述
+2. 选择合适的命令，自动复制到剪贴板
+3. 输入 cmd history 查看历史记录
+
+需要本地运行 Ollama。</string>
+	<key>uidata</key>
+	<dict>
+		<key>03A49C55-B891-4946-A031-6B5F74E1E592</key>
+		<dict>
+			<key>xpos</key>
+			<real>100</real>
+			<key>ypos</key>
+			<real>200</real>
+		</dict>
+		<key>D7F2A8E1-3B4C-4D5E-9F6A-1C2D3E4F5A6B</key>
+		<dict>
+			<key>xpos</key>
+			<real>380</real>
+			<key>ypos</key>
+			<real>200</real>
+		</dict>
+		<key>E8A3B9F2-4C5D-4E6F-A071-2D3E4F5A6B7C</key>
+		<dict>
+			<key>xpos</key>
+			<real>620</real>
+			<key>ypos</key>
+			<real>200</real>
+		</dict>
+	</dict>
+	<key>userconfigurationconfig</key>
+	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>http://localhost:11434</string>
+				<key>placeholder</key>
+				<string>http://localhost:11434</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Ollama 服务地址</string>
+			<key>label</key>
+			<string>Ollama URL</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>OLLAMA_URL</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>qwen2:7b</string>
+				<key>placeholder</key>
+				<string>qwen2:7b</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>要使用的 Ollama 模型名称</string>
+			<key>label</key>
+			<string>Ollama Model</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>OLLAMA_MODEL</string>
+		</dict>
+	</array>
+	<key>version</key>
+	<string>1.0.0</string>
+	<key>webaddress</key>
+	<string></string>
+</dict>
+</plist>
